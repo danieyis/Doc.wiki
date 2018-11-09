@@ -1,1 +1,3 @@
-Welcome to the Doc wiki!
+Notes
+
+http://jsfiddle.net -> tool
